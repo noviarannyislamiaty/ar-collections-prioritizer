@@ -1,0 +1,401 @@
+customer_id,customer_name,segment,region,payment_terms_days,credit_limit,tenure_months_at_start
+C0001,Birch Fabrication Group (fictional),Retail Hardware,East,30,7600.0,63
+C0002,Iris Supply Inc. (fictional),Manufacturing,East,60,19600.0,33
+C0003,Birch Facilities LLC (fictional),Hospitality,South,45,6100.0,105
+C0004,Birch Contracting Inc. (fictional),Manufacturing,East,60,57700.0,85
+C0005,Orchid Fabrication Group (fictional),Hospitality,West,60,13700.0,92
+C0006,Pinnacle Contracting Ltd (fictional),Manufacturing,South,60,286100.0,113
+C0007,Quarry Supply Co. (fictional),Manufacturing,Central,60,20700.0,29
+C0008,Harbor Builders Inc. (fictional),Construction,East,30,33200.0,10
+C0009,Pinnacle Facilities Co. (fictional),Manufacturing,Central,45,5900.0,69
+C0010,Quarry Contracting Co. (fictional),Facility Services,North,45,120700.0,39
+C0011,Juniper Hardware Ltd (fictional),Retail Hardware,South,45,57700.0,52
+C0012,Lumen Interiors Ltd (fictional),Retail Hardware,West,60,26100.0,28
+C0013,Ridge Interiors LLC (fictional),Hospitality,Central,60,7900.0,47
+C0014,Maple Builders Group (fictional),Hospitality,South,45,22400.0,47
+C0015,Orchid Works Ltd (fictional),Facility Services,Central,30,7300.0,42
+C0016,Tundra Supply Inc. (fictional),Manufacturing,North,30,54500.0,89
+C0017,Nimbus Fabrication Group (fictional),Manufacturing,East,30,26200.0,71
+C0018,Delta Works Co. (fictional),Facility Services,South,30,23800.0,56
+C0019,Juniper Fixtures Co. (fictional),Construction,East,30,4300.0,13
+C0020,Delta Fabrication Group (fictional),Construction,Central,30,11300.0,68
+C0021,Summit Fabrication LLC (fictional),Manufacturing,West,30,39100.0,21
+C0022,Tundra Supply LLC (fictional),Retail Hardware,West,45,54600.0,37
+C0023,Summit Works Ltd (fictional),Hospitality,South,30,52000.0,49
+C0024,Juniper Fabrication Ltd (fictional),Retail Hardware,Central,60,4600.0,16
+C0025,Juniper Builders Group (fictional),Hospitality,East,45,36400.0,46
+C0026,Juniper Works LLC (fictional),Facility Services,West,30,36200.0,32
+C0027,Lumen Facilities Inc. (fictional),Manufacturing,West,30,7000.0,101
+C0028,Iris Builders Inc. (fictional),Construction,West,30,27200.0,103
+C0029,Maple Fabrication Ltd (fictional),Retail Hardware,West,60,29400.0,0
+C0030,Granite Fabrication Inc. (fictional),Manufacturing,East,30,23100.0,72
+C0031,Iris Interiors Inc. (fictional),Hospitality,West,45,4100.0,76
+C0032,Harbor Interiors LLC (fictional),Manufacturing,Central,60,23000.0,45
+C0033,Ember Facilities Group (fictional),Construction,South,60,20600.0,56
+C0034,Cobalt Interiors Ltd (fictional),Facility Services,East,30,25000.0,94
+C0035,Quarry Fixtures Group (fictional),Construction,North,30,16200.0,45
+C0036,Pinnacle Fabrication Group (fictional),Construction,South,30,20400.0,7
+C0037,Juniper Fabrication LLC (fictional),Retail Hardware,West,30,31000.0,44
+C0038,Pinnacle Contracting Co. (fictional),Manufacturing,West,30,29200.0,30
+C0039,Kestrel Contracting Ltd (fictional),Manufacturing,South,45,22300.0,45
+C0040,Cobalt Hardware Ltd (fictional),Manufacturing,East,60,19500.0,27
+C0041,Iris Facilities Group (fictional),Manufacturing,Central,45,22800.0,17
+C0042,Juniper Interiors Co. (fictional),Manufacturing,North,45,6600.0,118
+C0043,Birch Fabrication Co. (fictional),Construction,North,30,29300.0,15
+C0044,Maple Contracting Co. (fictional),Construction,South,60,23400.0,84
+C0045,Birch Contracting Group (fictional),Retail Hardware,West,45,14700.0,86
+C0046,Granite Facilities Ltd (fictional),Manufacturing,South,60,35800.0,74
+C0047,Granite Supply Inc. (fictional),Construction,Central,60,6100.0,109
+C0048,Ember Hardware Co. (fictional),Retail Hardware,Central,30,4100.0,0
+C0049,Tundra Interiors Ltd (fictional),Retail Hardware,East,30,24900.0,36
+C0050,Ember Interiors Ltd (fictional),Construction,South,30,16900.0,22
+C0051,Ridge Hardware Inc. (fictional),Facility Services,North,30,25200.0,69
+C0052,Falcon Supply Group (fictional),Manufacturing,Central,60,19500.0,76
+C0053,Cobalt Contracting Co. (fictional),Retail Hardware,Central,30,51200.0,107
+C0054,Pinnacle Logistics Group (fictional),Construction,East,45,28400.0,45
+C0055,Iris Supply Co. (fictional),Manufacturing,East,45,34800.0,28
+C0056,Quarry Works Ltd (fictional),Facility Services,West,30,17400.0,110
+C0057,Granite Fixtures Ltd (fictional),Manufacturing,West,30,4500.0,80
+C0058,Birch Fabrication Group (fictional),Facility Services,North,45,39000.0,91
+C0059,Nimbus Supply Group (fictional),Retail Hardware,West,45,53400.0,53
+C0060,Delta Logistics Co. (fictional),Facility Services,Central,30,36100.0,53
+C0061,Summit Builders Co. (fictional),Facility Services,West,30,11800.0,46
+C0062,Nimbus Supply Co. (fictional),Manufacturing,East,45,38000.0,89
+C0063,Delta Works LLC (fictional),Construction,East,30,42900.0,25
+C0064,Granite Facilities Group (fictional),Construction,South,60,99300.0,117
+C0065,Maple Works Inc. (fictional),Facility Services,West,30,13400.0,21
+C0066,Birch Works Ltd (fictional),Manufacturing,South,30,15800.0,55
+C0067,Granite Logistics LLC (fictional),Manufacturing,South,30,51200.0,37
+C0068,Summit Supply Group (fictional),Hospitality,South,45,30600.0,77
+C0069,Juniper Hardware Group (fictional),Facility Services,South,45,6200.0,81
+C0070,Tundra Hardware Group (fictional),Facility Services,South,30,33200.0,110
+C0071,Falcon Fabrication Group (fictional),Construction,North,60,28300.0,94
+C0072,Iris Fabrication LLC (fictional),Retail Hardware,West,30,28900.0,29
+C0073,Birch Fixtures Co. (fictional),Hospitality,East,30,20100.0,24
+C0074,Summit Builders Co. (fictional),Manufacturing,Central,30,20800.0,106
+C0075,Orchid Hardware Group (fictional),Retail Hardware,North,30,56100.0,58
+C0076,Granite Interiors Co. (fictional),Facility Services,West,45,10900.0,11
+C0077,Kestrel Builders Co. (fictional),Hospitality,North,30,19500.0,98
+C0078,Ridge Fixtures Group (fictional),Retail Hardware,East,45,19900.0,77
+C0079,Juniper Fabrication Group (fictional),Construction,East,30,60000.0,3
+C0080,Iris Works Group (fictional),Facility Services,East,60,9600.0,93
+C0081,Cobalt Contracting Ltd (fictional),Construction,West,30,10400.0,72
+C0082,Maple Facilities Ltd (fictional),Construction,Central,60,3000.0,73
+C0083,Pinnacle Supply Group (fictional),Construction,South,30,29300.0,103
+C0084,Alder Builders Co. (fictional),Retail Hardware,Central,30,5200.0,59
+C0085,Delta Works Group (fictional),Retail Hardware,North,60,14700.0,55
+C0086,Cobalt Facilities Ltd (fictional),Facility Services,South,45,50200.0,74
+C0087,Delta Contracting Group (fictional),Facility Services,South,45,15500.0,23
+C0088,Delta Hardware Inc. (fictional),Hospitality,Central,30,27400.0,18
+C0089,Tundra Contracting Co. (fictional),Manufacturing,North,45,15600.0,101
+C0090,Granite Facilities Co. (fictional),Retail Hardware,South,60,48600.0,25
+C0091,Falcon Fixtures Ltd (fictional),Facility Services,East,45,38500.0,60
+C0092,Tundra Supply Co. (fictional),Manufacturing,Central,30,12400.0,32
+C0093,Juniper Fabrication Ltd (fictional),Construction,East,45,26200.0,27
+C0094,Birch Hardware Co. (fictional),Facility Services,Central,45,38500.0,71
+C0095,Nimbus Supply Co. (fictional),Hospitality,West,60,21200.0,96
+C0096,Summit Builders Co. (fictional),Retail Hardware,West,30,8200.0,53
+C0097,Kestrel Supply Inc. (fictional),Manufacturing,West,30,53400.0,16
+C0098,Falcon Logistics LLC (fictional),Retail Hardware,North,60,7200.0,29
+C0099,Kestrel Contracting Inc. (fictional),Retail Hardware,East,45,52900.0,19
+C0100,Iris Hardware Ltd (fictional),Facility Services,East,45,33800.0,105
+C0101,Harbor Interiors Ltd (fictional),Construction,South,30,37100.0,38
+C0102,Ridge Contracting Ltd (fictional),Facility Services,North,30,18900.0,44
+C0103,Granite Contracting LLC (fictional),Construction,North,45,18800.0,8
+C0104,Cobalt Facilities Group (fictional),Manufacturing,West,30,55100.0,53
+C0105,Cobalt Hardware LLC (fictional),Facility Services,West,30,9200.0,109
+C0106,Nimbus Fabrication Group (fictional),Retail Hardware,South,45,28100.0,49
+C0107,Summit Fabrication LLC (fictional),Manufacturing,West,45,45000.0,78
+C0108,Cobalt Facilities Inc. (fictional),Manufacturing,West,60,18100.0,21
+C0109,Tundra Hardware LLC (fictional),Facility Services,Central,30,11700.0,17
+C0110,Alder Builders Co. (fictional),Retail Hardware,Central,30,7800.0,87
+C0111,Kestrel Works LLC (fictional),Hospitality,Central,60,6600.0,7
+C0112,Quarry Supply Inc. (fictional),Retail Hardware,North,30,6200.0,53
+C0113,Tundra Works LLC (fictional),Manufacturing,West,30,50000.0,38
+C0114,Tundra Facilities LLC (fictional),Hospitality,South,30,63000.0,1
+C0115,Maple Contracting Inc. (fictional),Manufacturing,East,45,62500.0,63
+C0116,Falcon Logistics Inc. (fictional),Construction,West,60,8200.0,115
+C0117,Delta Builders Co. (fictional),Retail Hardware,West,45,21700.0,8
+C0118,Alder Hardware Co. (fictional),Construction,East,45,56400.0,97
+C0119,Tundra Logistics Ltd (fictional),Retail Hardware,Central,30,16100.0,64
+C0120,Ridge Fixtures Group (fictional),Hospitality,North,30,20400.0,86
+C0121,Quarry Interiors LLC (fictional),Retail Hardware,North,30,3500.0,11
+C0122,Ridge Builders Co. (fictional),Facility Services,North,30,26400.0,104
+C0123,Juniper Works Ltd (fictional),Construction,Central,30,6700.0,1
+C0124,Pinnacle Works Group (fictional),Hospitality,East,30,26700.0,108
+C0125,Iris Works Inc. (fictional),Construction,East,30,7500.0,78
+C0126,Birch Fabrication Group (fictional),Construction,West,45,36500.0,40
+C0127,Harbor Hardware Ltd (fictional),Construction,East,45,31600.0,0
+C0128,Summit Logistics LLC (fictional),Construction,East,30,15500.0,73
+C0129,Alder Builders Ltd (fictional),Retail Hardware,North,30,6300.0,10
+C0130,Quarry Interiors Ltd (fictional),Retail Hardware,North,45,4900.0,73
+C0131,Orchid Builders LLC (fictional),Facility Services,Central,45,15600.0,92
+C0132,Lumen Fabrication Inc. (fictional),Construction,East,60,17500.0,32
+C0133,Alder Builders LLC (fictional),Construction,North,30,4700.0,28
+C0134,Granite Logistics Group (fictional),Facility Services,South,60,22700.0,26
+C0135,Granite Logistics Co. (fictional),Construction,South,30,15400.0,26
+C0136,Kestrel Supply Ltd (fictional),Retail Hardware,South,30,5400.0,13
+C0137,Summit Fixtures Ltd (fictional),Construction,South,30,10700.0,29
+C0138,Ember Hardware Ltd (fictional),Facility Services,West,30,62800.0,79
+C0139,Alder Facilities Inc. (fictional),Facility Services,North,30,46800.0,36
+C0140,Cobalt Hardware Co. (fictional),Facility Services,South,30,12300.0,93
+C0141,Summit Facilities Group (fictional),Construction,East,45,48900.0,98
+C0142,Lumen Supply Ltd (fictional),Construction,East,30,11100.0,91
+C0143,Ridge Interiors Ltd (fictional),Manufacturing,Central,30,30300.0,64
+C0144,Orchid Fixtures Group (fictional),Construction,Central,30,29400.0,37
+C0145,Quarry Builders Co. (fictional),Retail Hardware,South,30,17600.0,111
+C0146,Cobalt Contracting Inc. (fictional),Retail Hardware,East,30,32100.0,24
+C0147,Birch Works Inc. (fictional),Facility Services,North,30,13500.0,55
+C0148,Granite Builders Co. (fictional),Facility Services,West,30,46000.0,54
+C0149,Kestrel Facilities LLC (fictional),Manufacturing,North,45,21900.0,89
+C0150,Tundra Contracting LLC (fictional),Manufacturing,North,60,1800.0,65
+C0151,Tundra Logistics Co. (fictional),Facility Services,West,30,35100.0,95
+C0152,Alder Contracting Co. (fictional),Facility Services,North,45,2700.0,110
+C0153,Cobalt Facilities Inc. (fictional),Construction,East,60,12800.0,46
+C0154,Cobalt Fabrication Ltd (fictional),Retail Hardware,North,60,58300.0,104
+C0155,Orchid Supply Ltd (fictional),Retail Hardware,West,45,22500.0,20
+C0156,Tundra Builders Co. (fictional),Construction,West,60,9900.0,109
+C0157,Delta Logistics Group (fictional),Facility Services,East,60,6400.0,21
+C0158,Quarry Supply Co. (fictional),Hospitality,Central,45,64000.0,102
+C0159,Maple Fabrication Inc. (fictional),Construction,East,30,6400.0,46
+C0160,Alder Facilities Ltd (fictional),Retail Hardware,North,30,32200.0,115
+C0161,Falcon Interiors LLC (fictional),Manufacturing,North,30,26100.0,15
+C0162,Pinnacle Supply LLC (fictional),Construction,South,30,7400.0,55
+C0163,Granite Contracting Group (fictional),Construction,South,30,15800.0,108
+C0164,Maple Logistics Inc. (fictional),Construction,South,30,9900.0,5
+C0165,Pinnacle Facilities LLC (fictional),Hospitality,South,45,34600.0,31
+C0166,Iris Builders LLC (fictional),Construction,East,45,26600.0,10
+C0167,Summit Supply Ltd (fictional),Construction,North,60,3600.0,38
+C0168,Nimbus Logistics Inc. (fictional),Construction,West,30,10200.0,46
+C0169,Falcon Supply Co. (fictional),Construction,South,30,12500.0,74
+C0170,Ember Hardware LLC (fictional),Retail Hardware,West,45,53900.0,30
+C0171,Tundra Fabrication Inc. (fictional),Construction,East,60,5600.0,19
+C0172,Quarry Logistics Ltd (fictional),Retail Hardware,Central,60,93800.0,20
+C0173,Ridge Fixtures Co. (fictional),Retail Hardware,East,60,25200.0,112
+C0174,Lumen Works Ltd (fictional),Manufacturing,South,60,9000.0,114
+C0175,Delta Interiors LLC (fictional),Construction,East,30,18000.0,26
+C0176,Granite Logistics Ltd (fictional),Manufacturing,West,30,10400.0,23
+C0177,Summit Logistics Co. (fictional),Retail Hardware,East,30,10400.0,6
+C0178,Delta Builders LLC (fictional),Construction,East,45,14700.0,115
+C0179,Lumen Builders Co. (fictional),Manufacturing,East,60,10100.0,84
+C0180,Cobalt Contracting Ltd (fictional),Manufacturing,South,30,5600.0,91
+C0181,Orchid Fixtures Ltd (fictional),Facility Services,South,45,21500.0,34
+C0182,Delta Interiors Ltd (fictional),Hospitality,Central,30,5600.0,76
+C0183,Iris Contracting Co. (fictional),Retail Hardware,West,30,13500.0,7
+C0184,Nimbus Interiors LLC (fictional),Retail Hardware,North,30,9300.0,81
+C0185,Quarry Works Inc. (fictional),Hospitality,Central,30,12800.0,69
+C0186,Kestrel Fabrication Inc. (fictional),Facility Services,West,60,136700.0,39
+C0187,Pinnacle Interiors Co. (fictional),Manufacturing,North,30,33600.0,85
+C0188,Alder Supply Ltd (fictional),Facility Services,West,60,26700.0,77
+C0189,Ridge Hardware LLC (fictional),Manufacturing,East,45,3200.0,52
+C0190,Ember Facilities Co. (fictional),Retail Hardware,Central,30,14300.0,22
+C0191,Summit Supply LLC (fictional),Construction,East,30,17200.0,2
+C0192,Alder Fixtures LLC (fictional),Facility Services,East,60,7500.0,112
+C0193,Summit Contracting Inc. (fictional),Facility Services,South,30,38600.0,33
+C0194,Cobalt Fixtures Inc. (fictional),Construction,South,60,10200.0,36
+C0195,Cobalt Fixtures Co. (fictional),Construction,West,30,12500.0,81
+C0196,Summit Facilities Ltd (fictional),Facility Services,Central,45,9600.0,30
+C0197,Quarry Interiors Inc. (fictional),Construction,Central,60,14800.0,45
+C0198,Summit Hardware Inc. (fictional),Construction,West,30,17800.0,85
+C0199,Granite Interiors Co. (fictional),Manufacturing,West,30,21000.0,71
+C0200,Pinnacle Facilities Group (fictional),Manufacturing,East,60,10700.0,78
+C0201,Maple Fabrication Group (fictional),Manufacturing,South,30,7000.0,0
+C0202,Cobalt Interiors Co. (fictional),Facility Services,West,30,34400.0,54
+C0203,Granite Contracting Inc. (fictional),Manufacturing,South,30,21500.0,57
+C0204,Ridge Interiors Co. (fictional),Retail Hardware,South,30,22400.0,75
+C0205,Pinnacle Works Group (fictional),Construction,Central,45,14800.0,18
+C0206,Maple Hardware LLC (fictional),Construction,East,45,58000.0,19
+C0207,Birch Builders Co. (fictional),Retail Hardware,South,30,14800.0,91
+C0208,Juniper Builders Co. (fictional),Construction,Central,60,20100.0,80
+C0209,Maple Hardware LLC (fictional),Retail Hardware,Central,30,14300.0,97
+C0210,Harbor Contracting LLC (fictional),Hospitality,South,30,121600.0,32
+C0211,Orchid Works Co. (fictional),Construction,East,45,10900.0,119
+C0212,Harbor Builders Group (fictional),Construction,East,60,49900.0,32
+C0213,Ember Hardware Group (fictional),Hospitality,West,30,4700.0,78
+C0214,Summit Facilities Inc. (fictional),Retail Hardware,Central,30,19600.0,19
+C0215,Ridge Supply Group (fictional),Construction,East,45,100200.0,110
+C0216,Granite Supply Co. (fictional),Manufacturing,West,60,39700.0,39
+C0217,Tundra Interiors Co. (fictional),Manufacturing,East,30,19000.0,96
+C0218,Nimbus Hardware Inc. (fictional),Retail Hardware,Central,30,13500.0,39
+C0219,Lumen Contracting Group (fictional),Retail Hardware,East,45,21900.0,94
+C0220,Maple Fixtures LLC (fictional),Facility Services,South,30,23500.0,54
+C0221,Delta Fabrication Ltd (fictional),Construction,East,30,13800.0,7
+C0222,Ember Contracting Group (fictional),Retail Hardware,Central,30,19800.0,22
+C0223,Kestrel Interiors Inc. (fictional),Facility Services,West,30,29500.0,82
+C0224,Cobalt Logistics Group (fictional),Retail Hardware,North,30,9500.0,23
+C0225,Maple Fixtures Group (fictional),Manufacturing,North,60,10300.0,33
+C0226,Orchid Contracting Ltd (fictional),Construction,East,45,4400.0,65
+C0227,Kestrel Logistics Group (fictional),Retail Hardware,Central,45,38100.0,30
+C0228,Cobalt Logistics Inc. (fictional),Construction,East,60,32100.0,15
+C0229,Delta Interiors Co. (fictional),Manufacturing,East,30,25100.0,74
+C0230,Lumen Supply Group (fictional),Facility Services,West,30,36800.0,82
+C0231,Tundra Fabrication Inc. (fictional),Retail Hardware,East,60,17500.0,87
+C0232,Summit Fixtures LLC (fictional),Retail Hardware,Central,30,32700.0,113
+C0233,Orchid Contracting Ltd (fictional),Facility Services,West,45,21400.0,14
+C0234,Birch Contracting Group (fictional),Retail Hardware,West,45,12400.0,51
+C0235,Delta Builders Ltd (fictional),Manufacturing,West,30,18000.0,28
+C0236,Lumen Fixtures Co. (fictional),Retail Hardware,West,30,115500.0,108
+C0237,Juniper Supply Group (fictional),Manufacturing,North,30,13700.0,64
+C0238,Kestrel Fabrication Group (fictional),Hospitality,East,30,12200.0,11
+C0239,Summit Fabrication Co. (fictional),Facility Services,North,30,40300.0,83
+C0240,Juniper Hardware Co. (fictional),Retail Hardware,East,30,22700.0,5
+C0241,Cobalt Logistics Inc. (fictional),Construction,North,45,8900.0,32
+C0242,Cobalt Fabrication Ltd (fictional),Manufacturing,East,60,76000.0,86
+C0243,Orchid Fixtures Co. (fictional),Retail Hardware,South,60,23500.0,60
+C0244,Nimbus Fabrication Co. (fictional),Facility Services,North,30,8500.0,91
+C0245,Summit Fabrication LLC (fictional),Construction,North,30,70200.0,68
+C0246,Nimbus Fabrication LLC (fictional),Manufacturing,East,30,35100.0,101
+C0247,Orchid Interiors Inc. (fictional),Facility Services,North,30,7400.0,67
+C0248,Pinnacle Facilities LLC (fictional),Retail Hardware,Central,60,93800.0,6
+C0249,Pinnacle Works Co. (fictional),Construction,West,30,31300.0,8
+C0250,Granite Works Ltd (fictional),Hospitality,West,30,14100.0,93
+C0251,Tundra Builders Ltd (fictional),Construction,North,60,72900.0,4
+C0252,Summit Contracting Co. (fictional),Construction,West,30,16500.0,45
+C0253,Orchid Works Ltd (fictional),Manufacturing,West,30,19900.0,1
+C0254,Orchid Builders Co. (fictional),Hospitality,South,30,13700.0,36
+C0255,Summit Logistics LLC (fictional),Construction,North,45,49100.0,71
+C0256,Pinnacle Facilities Co. (fictional),Retail Hardware,East,45,18700.0,20
+C0257,Cobalt Works Group (fictional),Manufacturing,West,30,24900.0,55
+C0258,Tundra Fixtures Group (fictional),Manufacturing,North,60,11300.0,119
+C0259,Quarry Logistics Co. (fictional),Facility Services,North,60,13800.0,8
+C0260,Cobalt Hardware Inc. (fictional),Retail Hardware,South,60,16200.0,7
+C0261,Ridge Facilities Ltd (fictional),Manufacturing,East,30,5000.0,32
+C0262,Cobalt Supply Co. (fictional),Manufacturing,East,30,5100.0,99
+C0263,Alder Facilities Co. (fictional),Manufacturing,East,60,27700.0,48
+C0264,Alder Fixtures Co. (fictional),Retail Hardware,South,30,2500.0,76
+C0265,Orchid Interiors Co. (fictional),Construction,North,45,26800.0,4
+C0266,Falcon Logistics Co. (fictional),Hospitality,North,45,8200.0,88
+C0267,Granite Supply Ltd (fictional),Manufacturing,North,30,43700.0,8
+C0268,Granite Contracting Inc. (fictional),Manufacturing,West,45,9400.0,85
+C0269,Orchid Fabrication Co. (fictional),Construction,West,60,39200.0,17
+C0270,Cobalt Works Inc. (fictional),Construction,East,45,13600.0,103
+C0271,Alder Interiors Group (fictional),Manufacturing,North,30,25300.0,35
+C0272,Falcon Fabrication Inc. (fictional),Construction,East,60,29800.0,22
+C0273,Alder Builders Group (fictional),Hospitality,Central,45,8700.0,40
+C0274,Tundra Fixtures Group (fictional),Facility Services,South,45,68800.0,0
+C0275,Cobalt Facilities Group (fictional),Manufacturing,East,60,6400.0,19
+C0276,Birch Facilities Inc. (fictional),Manufacturing,East,45,18500.0,71
+C0277,Ridge Fixtures LLC (fictional),Facility Services,South,30,31400.0,36
+C0278,Ember Supply Ltd (fictional),Facility Services,East,30,53900.0,42
+C0279,Ridge Fabrication Inc. (fictional),Retail Hardware,East,30,113500.0,96
+C0280,Delta Fixtures Inc. (fictional),Retail Hardware,East,45,13200.0,14
+C0281,Falcon Facilities Inc. (fictional),Facility Services,West,45,10600.0,47
+C0282,Alder Fixtures Ltd (fictional),Retail Hardware,East,45,6300.0,22
+C0283,Delta Fixtures Inc. (fictional),Hospitality,North,30,53700.0,57
+C0284,Maple Logistics Inc. (fictional),Retail Hardware,North,45,24100.0,39
+C0285,Tundra Hardware LLC (fictional),Construction,East,60,26700.0,5
+C0286,Quarry Hardware Ltd (fictional),Facility Services,Central,30,8400.0,8
+C0287,Nimbus Interiors Inc. (fictional),Facility Services,North,45,36600.0,102
+C0288,Summit Builders Group (fictional),Construction,North,45,11600.0,6
+C0289,Quarry Facilities Inc. (fictional),Construction,West,45,38100.0,93
+C0290,Quarry Supply Ltd (fictional),Retail Hardware,East,30,316000.0,109
+C0291,Juniper Hardware Ltd (fictional),Facility Services,South,45,26400.0,55
+C0292,Cobalt Facilities Co. (fictional),Hospitality,South,60,40100.0,37
+C0293,Kestrel Fabrication Co. (fictional),Construction,West,45,21300.0,93
+C0294,Maple Fixtures Inc. (fictional),Construction,East,60,3100.0,117
+C0295,Iris Builders Inc. (fictional),Manufacturing,West,60,18900.0,14
+C0296,Orchid Fixtures Ltd (fictional),Manufacturing,South,30,9800.0,115
+C0297,Alder Hardware Ltd (fictional),Facility Services,East,45,8200.0,113
+C0298,Orchid Contracting Inc. (fictional),Construction,Central,30,59800.0,17
+C0299,Orchid Facilities Co. (fictional),Construction,South,60,28400.0,6
+C0300,Birch Fixtures Group (fictional),Retail Hardware,South,30,34700.0,85
+C0301,Alder Fixtures LLC (fictional),Retail Hardware,North,30,16600.0,9
+C0302,Ridge Supply Group (fictional),Facility Services,West,60,13200.0,72
+C0303,Iris Builders LLC (fictional),Construction,North,30,36700.0,7
+C0304,Birch Fabrication Ltd (fictional),Retail Hardware,South,45,28500.0,82
+C0305,Harbor Logistics Co. (fictional),Hospitality,West,30,19500.0,27
+C0306,Juniper Contracting Group (fictional),Retail Hardware,North,60,22500.0,11
+C0307,Falcon Facilities Inc. (fictional),Retail Hardware,Central,60,24500.0,7
+C0308,Lumen Supply Ltd (fictional),Construction,East,30,4000.0,22
+C0309,Ember Logistics Co. (fictional),Facility Services,South,45,3100.0,64
+C0310,Granite Supply Co. (fictional),Facility Services,East,30,20800.0,9
+C0311,Kestrel Facilities LLC (fictional),Manufacturing,West,45,13900.0,96
+C0312,Maple Supply Inc. (fictional),Manufacturing,East,45,8600.0,72
+C0313,Delta Builders Co. (fictional),Hospitality,Central,60,25100.0,35
+C0314,Kestrel Facilities Co. (fictional),Hospitality,Central,30,25000.0,118
+C0315,Summit Supply Ltd (fictional),Hospitality,South,30,3500.0,79
+C0316,Cobalt Logistics Ltd (fictional),Hospitality,West,45,12600.0,80
+C0317,Summit Hardware Ltd (fictional),Construction,South,45,33300.0,20
+C0318,Granite Facilities Co. (fictional),Construction,Central,30,22100.0,85
+C0319,Pinnacle Facilities Co. (fictional),Facility Services,South,30,9300.0,67
+C0320,Maple Logistics Co. (fictional),Retail Hardware,South,30,33800.0,118
+C0321,Delta Supply Inc. (fictional),Construction,West,60,57800.0,57
+C0322,Ember Logistics Co. (fictional),Manufacturing,West,30,40200.0,81
+C0323,Maple Works Inc. (fictional),Retail Hardware,North,30,17200.0,40
+C0324,Alder Hardware Co. (fictional),Retail Hardware,East,60,9500.0,4
+C0325,Juniper Supply Ltd (fictional),Construction,South,30,10300.0,15
+C0326,Ember Fixtures Co. (fictional),Facility Services,West,45,17900.0,104
+C0327,Harbor Contracting Co. (fictional),Construction,East,30,37300.0,88
+C0328,Orchid Contracting Group (fictional),Manufacturing,Central,60,27400.0,43
+C0329,Lumen Facilities Group (fictional),Retail Hardware,Central,45,31600.0,83
+C0330,Granite Hardware Group (fictional),Manufacturing,West,60,29800.0,0
+C0331,Granite Contracting Ltd (fictional),Facility Services,West,30,19200.0,4
+C0332,Iris Contracting Group (fictional),Facility Services,Central,45,38400.0,60
+C0333,Kestrel Works Inc. (fictional),Facility Services,North,45,37300.0,74
+C0334,Kestrel Interiors Group (fictional),Manufacturing,West,30,14800.0,112
+C0335,Lumen Interiors Ltd (fictional),Manufacturing,West,30,7400.0,91
+C0336,Summit Interiors Co. (fictional),Construction,North,30,102000.0,30
+C0337,Orchid Contracting LLC (fictional),Hospitality,Central,60,18600.0,97
+C0338,Pinnacle Hardware LLC (fictional),Construction,West,45,7000.0,58
+C0339,Kestrel Interiors LLC (fictional),Manufacturing,South,45,8500.0,99
+C0340,Juniper Fixtures Ltd (fictional),Construction,East,45,56500.0,20
+C0341,Birch Fixtures Inc. (fictional),Facility Services,East,45,18000.0,3
+C0342,Quarry Interiors Ltd (fictional),Manufacturing,Central,30,12500.0,6
+C0343,Birch Hardware Co. (fictional),Construction,Central,30,46700.0,118
+C0344,Granite Supply Ltd (fictional),Facility Services,Central,45,5300.0,9
+C0345,Orchid Works Ltd (fictional),Facility Services,West,30,9000.0,112
+C0346,Orchid Logistics Ltd (fictional),Construction,North,60,36100.0,87
+C0347,Iris Interiors Group (fictional),Manufacturing,Central,60,38400.0,17
+C0348,Ridge Supply LLC (fictional),Manufacturing,North,30,47000.0,103
+C0349,Orchid Builders LLC (fictional),Manufacturing,North,45,29200.0,17
+C0350,Maple Facilities Ltd (fictional),Facility Services,North,30,28100.0,17
+C0351,Kestrel Works Co. (fictional),Retail Hardware,Central,60,25500.0,69
+C0352,Tundra Fixtures Inc. (fictional),Construction,East,60,18700.0,34
+C0353,Iris Fabrication Co. (fictional),Construction,South,60,19500.0,34
+C0354,Granite Fabrication Group (fictional),Construction,North,30,19400.0,23
+C0355,Cobalt Fabrication Group (fictional),Hospitality,East,30,28100.0,72
+C0356,Harbor Logistics Group (fictional),Manufacturing,West,30,29200.0,3
+C0357,Granite Fixtures Group (fictional),Manufacturing,Central,30,33500.0,29
+C0358,Ember Fabrication Co. (fictional),Retail Hardware,East,30,26100.0,66
+C0359,Juniper Builders Group (fictional),Retail Hardware,West,30,7700.0,58
+C0360,Delta Supply Inc. (fictional),Retail Hardware,Central,60,32500.0,83
+C0361,Summit Logistics Inc. (fictional),Retail Hardware,Central,30,21800.0,25
+C0362,Lumen Hardware Inc. (fictional),Facility Services,South,30,33300.0,77
+C0363,Quarry Logistics Group (fictional),Construction,Central,60,147400.0,91
+C0364,Cobalt Contracting Co. (fictional),Construction,East,45,17300.0,46
+C0365,Quarry Works LLC (fictional),Hospitality,Central,45,37100.0,30
+C0366,Birch Interiors Group (fictional),Retail Hardware,North,45,69800.0,66
+C0367,Alder Supply Co. (fictional),Hospitality,North,60,26400.0,69
+C0368,Juniper Logistics Ltd (fictional),Construction,Central,45,114700.0,11
+C0369,Granite Builders LLC (fictional),Retail Hardware,West,45,10400.0,67
+C0370,Summit Logistics Ltd (fictional),Construction,North,45,31500.0,18
+C0371,Maple Hardware Ltd (fictional),Facility Services,Central,30,7100.0,68
+C0372,Falcon Builders Co. (fictional),Construction,North,30,12800.0,111
+C0373,Tundra Contracting Group (fictional),Construction,West,30,16200.0,64
+C0374,Juniper Fixtures Ltd (fictional),Hospitality,South,30,45500.0,91
+C0375,Falcon Hardware Inc. (fictional),Facility Services,North,45,19700.0,37
+C0376,Quarry Interiors Group (fictional),Retail Hardware,Central,30,66700.0,110
+C0377,Lumen Facilities Co. (fictional),Retail Hardware,Central,30,25900.0,97
+C0378,Nimbus Fabrication Group (fictional),Facility Services,North,30,21900.0,110
+C0379,Maple Fixtures Group (fictional),Retail Hardware,North,60,159200.0,88
+C0380,Harbor Fabrication Co. (fictional),Construction,West,30,31700.0,77
+C0381,Ridge Works Inc. (fictional),Hospitality,North,45,13200.0,63
+C0382,Quarry Works Co. (fictional),Manufacturing,West,60,12400.0,111
+C0383,Kestrel Fabrication Group (fictional),Manufacturing,Central,30,11900.0,101
+C0384,Ridge Works Co. (fictional),Retail Hardware,West,45,34500.0,50
+C0385,Iris Logistics LLC (fictional),Construction,South,30,23700.0,10
+C0386,Lumen Builders Inc. (fictional),Hospitality,North,30,15600.0,0
+C0387,Harbor Works Co. (fictional),Facility Services,West,45,27300.0,28
+C0388,Juniper Interiors Co. (fictional),Construction,North,60,43100.0,7
+C0389,Kestrel Builders Ltd (fictional),Facility Services,East,30,8600.0,25
+C0390,Harbor Logistics Inc. (fictional),Manufacturing,East,45,11500.0,13
+C0391,Maple Facilities LLC (fictional),Retail Hardware,West,30,16500.0,117
+C0392,Delta Fixtures LLC (fictional),Manufacturing,South,45,44700.0,11
+C0393,Granite Builders LLC (fictional),Manufacturing,West,45,31200.0,75
+C0394,Alder Facilities Inc. (fictional),Construction,West,45,7500.0,42
+C0395,Nimbus Supply Co. (fictional),Hospitality,South,45,23500.0,20
+C0396,Granite Builders Co. (fictional),Facility Services,South,30,15000.0,84
+C0397,Lumen Fixtures Co. (fictional),Retail Hardware,North,45,11800.0,116
+C0398,Falcon Builders Group (fictional),Construction,East,45,14100.0,94
+C0399,Kestrel Facilities Group (fictional),Hospitality,South,45,77600.0,117
+C0400,Tundra Interiors Group (fictional),Facility Services,North,30,43400.0,70

@@ -1,0 +1,21 @@
+{
+  "invoice_id": "INV-DEMO-1",
+  "amount": 18500,
+  "terms_days": 45,
+  "segment": "Construction",
+  "days_past_due": 12,
+  "hist_n_closed": 34,
+  "hist_mean_dbt": 18,
+  "hist_max_dbt": 72,
+  "hist_share_late30": 0.29,
+  "hist_avg_days_to_pay": 63,
+  "recent_mean_dbt": 27,
+  "hist_median_amount": 9000,
+  "open_count_at_issue": 7,
+  "overdue_count_at_issue": 3,
+  "max_days_overdue_at_issue": 38,
+  "utilization_at_issue": 0.85,
+  "overdue_util_at_issue": 0.33,
+  "tenure_months": 40,
+  "issue_month": 11
+}

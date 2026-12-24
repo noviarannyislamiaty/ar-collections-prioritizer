@@ -1,0 +1,172 @@
+{
+  "kpis": {
+    "as_of": "2026-12-22",
+    "open_invoices": 3468,
+    "open_ar": 21235271.74,
+    "overdue_ar": 6539642.99,
+    "ar_over_30dpd": 3377558.87,
+    "expected_cash_at_risk": 7568756.74,
+    "expected_cash_at_risk_not_yet_late": 4191197.87,
+    "company_dso_90d": 56.6,
+    "worklist_customers": 60,
+    "worklist_calls": 60,
+    "worklist_emails": 0,
+    "worklist_minutes": 900,
+    "auto_reminder_emails": 123,
+    "capacity_minutes": 900,
+    "forecast_4w_total": 9182341.3
+  },
+  "evaluation": {
+    "split_date": "2026-06-05",
+    "n_train": 27901,
+    "n_test": 6280,
+    "model": {
+      "n": 6280,
+      "positive_rate": 0.167,
+      "roc_auc": 0.7881,
+      "pr_auc": 0.4513,
+      "brier": 0.1166,
+      "brier_climatology": 0.1391,
+      "ece": 0.02,
+      "top_decile_late_rate": 0.5382,
+      "calibration": {
+        "mean_pred": [
+          0.0266,
+          0.0458,
+          0.0607,
+          0.0789,
+          0.1057,
+          0.1439,
+          0.1876,
+          0.241,
+          0.3219,
+          0.4259
+        ],
+        "frac_pos": [
+          0.0206,
+          0.0304,
+          0.0556,
+          0.0638,
+          0.1033,
+          0.1238,
+          0.1907,
+          0.244,
+          0.3033,
+          0.5377
+        ]
+      }
+    },
+    "logistic_baseline": {
+      "n": 6280,
+      "positive_rate": 0.167,
+      "roc_auc": 0.7775,
+      "pr_auc": 0.4305,
+      "brier": 0.1216,
+      "brier_climatology": 0.1391,
+      "ece": 0.0537,
+      "top_decile_late_rate": 0.5143,
+      "calibration": {
+        "mean_pred": [
+          0.0176,
+          0.0263,
+          0.035,
+          0.0447,
+          0.0568,
+          0.0718,
+          0.092,
+          0.1258,
+          0.2019,
+          0.4613
+        ],
+        "frac_pos": [
+          0.0223,
+          0.043,
+          0.0573,
+          0.0685,
+          0.0828,
+          0.1369,
+          0.2213,
+          0.2213,
+          0.3025,
+          0.5143
+        ]
+      }
+    },
+    "rule_of_thumb": {
+      "n": 6280,
+      "positive_rate": 0.167,
+      "roc_auc": 0.7639,
+      "pr_auc": 0.4145,
+      "brier": 0.1203,
+      "brier_climatology": 0.1391,
+      "ece": 0.0304,
+      "top_decile_late_rate": 0.4984,
+      "calibration": {
+        "mean_pred": [
+          0.0062,
+          0.0226,
+          0.036,
+          0.0532,
+          0.0744,
+          0.1032,
+          0.1441,
+          0.1938,
+          0.2752,
+          0.4593
+        ],
+        "frac_pos": [
+          0.0285,
+          0.0396,
+          0.0438,
+          0.0882,
+          0.1175,
+          0.1234,
+          0.2226,
+          0.2344,
+          0.2755,
+          0.4984
+        ]
+      }
+    }
+  },
+  "backtest": {
+    "backtest_as_of": "2026-11-24",
+    "horizon_days": 28,
+    "open_items": 3496,
+    "forecast_weekly": [
+      2433954.77,
+      2565691.39,
+      2503336.65,
+      2346449.36
+    ],
+    "actual_weekly": [
+      2647735.34,
+      2864427.04,
+      2540073.68,
+      2272416.44
+    ],
+    "due_date_baseline_weekly": [
+      8734375.49,
+      2904995.09,
+      2170828.99,
+      2821156.52
+    ],
+    "forecast_wape": 0.0604,
+    "due_date_baseline_wape": 0.6824,
+    "forecast_total_error_pct": -0.046,
+    "worklist_customers": 60,
+    "capture_all_late_cash": {
+      "model_worklist": 0.6532,
+      "oldest_first": 0.4561,
+      "largest_balance_first": 0.6384,
+      "random_mean": 0.2249
+    },
+    "capture_newly_late_cash": {
+      "model_worklist": 0.6066,
+      "oldest_first": 0.4149,
+      "largest_balance_first": 0.6377,
+      "random_mean": 0.2256
+    },
+    "newly_late_cash_total": 6175932.14
+  }
+}
